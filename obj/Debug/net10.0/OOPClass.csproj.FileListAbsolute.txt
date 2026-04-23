@@ -1,0 +1,14 @@
+F:\Aptech\OOPConcepts\OOPClass\obj\Debug\net10.0\OOPClass.GeneratedMSBuildEditorConfig.editorconfig
+F:\Aptech\OOPConcepts\OOPClass\obj\Debug\net10.0\OOPClass.AssemblyInfoInputs.cache
+F:\Aptech\OOPConcepts\OOPClass\obj\Debug\net10.0\OOPClass.AssemblyInfo.cs
+F:\Aptech\OOPConcepts\OOPClass\obj\Debug\net10.0\OOPClass.csproj.CoreCompileInputs.cache
+F:\Aptech\OOPConcepts\OOPClass\bin\Debug\net10.0\OOPClass.exe
+F:\Aptech\OOPConcepts\OOPClass\bin\Debug\net10.0\OOPClass.deps.json
+F:\Aptech\OOPConcepts\OOPClass\bin\Debug\net10.0\OOPClass.runtimeconfig.json
+F:\Aptech\OOPConcepts\OOPClass\bin\Debug\net10.0\OOPClass.dll
+F:\Aptech\OOPConcepts\OOPClass\bin\Debug\net10.0\OOPClass.pdb
+F:\Aptech\OOPConcepts\OOPClass\obj\Debug\net10.0\OOPClass.dll
+F:\Aptech\OOPConcepts\OOPClass\obj\Debug\net10.0\refint\OOPClass.dll
+F:\Aptech\OOPConcepts\OOPClass\obj\Debug\net10.0\OOPClass.pdb
+F:\Aptech\OOPConcepts\OOPClass\obj\Debug\net10.0\OOPClass.genruntimeconfig.cache
+F:\Aptech\OOPConcepts\OOPClass\obj\Debug\net10.0\ref\OOPClass.dll
